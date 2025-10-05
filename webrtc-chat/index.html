@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>client</title>
+</head>
+
+<body>
+  <div id="app">
+    <h2>WebRTC Chat</h2>
+
+    <button id="offerBtn">Create Offer</button>
+    <button id="answerBtn">Create Answer</button>
+    <button id="remoteBtn">Set Remote</button>
+
+    <div style="display: flex; gap: 10px;">
+      <div>
+        <h3>Local Description</h3>
+        <textarea id="localDesc" cols="30" rows="8" readonly></textarea>
+      </div>
+      <div>
+        <h3>Remote Description</h3>
+        <textarea id="remoteDesc" cols="30" rows="8"></textarea>
+      </div>
+    </div>
+
+    <h3>Chat</h3>
+    <input id="sendInput" type="text" placeholder="Type message..." />
+    <button id="sendBtn">Send</button>
+
+    <div id="messages"></div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>
